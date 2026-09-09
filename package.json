@@ -12,7 +12,7 @@
     "@lezer/highlight": "^1.2.1",
     "@lezer/lr": "^1.4.2",
     "@mdi/svg": "^7.4.47",
-    "colord": "^2.9.3",
+    "colord": "^2.9.4",
     "dayjs": "^1.11.13",
     "goober": "2.1.10",
     "is-mobile": "^5.0.0",
